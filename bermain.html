@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Bermain</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay loop muted playsinline id="bg-video"
+        style="
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        ">
+        <source src="assets/img/bg_video.mp4" type="video/mp4">
+    </video>
+
+    <!-- BACKSOUND -->
+    <audio id="bgm" src="assets/audio/backsound.mp3" loop></audio>
+
+    <!-- SOUND TOGGLE -->
+    <img id="sound-icon" 
+         src="assets/icons/sound-on.png" 
+         class="sound-btn"
+         onclick="toggleSound()">
+
+    <!-- ========================= -->
+    <!--        GAME AREA          -->
+    <!-- ========================= -->
+<div class="game-area">
+
+    <!-- TEMPAT GAMBAR MAKANAN -->
+    <div id="food-container">
+        <img src="" alt="Makanan" class="food-img">
+    </div>
+
+    <!-- PERTANYAAN -->
+    <h3 class="question"></h3>
+
+</div>
+
+
+
+    <!-- ========================= -->
+    <!--        PLAYERS AREA       -->
+    <!-- ========================= -->
+    <div class="players-container">
+
+        <!-- PLAYER 1 -->
+        <div class="player">
+            <div class="player-header">
+                <h3>Player 1</h3>
+                <div id="stars1" class="stars"></div>
+            </div>
+            <div class="numpad">
+                <button onclick="answer(1,1)"><img src="assets/numbers/1.png"></button>
+                <button onclick="answer(1,2)"><img src="assets/numbers/2.png"></button>
+                <button onclick="answer(1,3)"><img src="assets/numbers/3.png"></button>
+                <button onclick="answer(1,4)"><img src="assets/numbers/4.png"></button>
+                <button onclick="answer(1,5)"><img src="assets/numbers/5.png"></button>
+                <button onclick="answer(1,6)"><img src="assets/numbers/6.png"></button>
+            </div>
+        </div>
+
+        <!-- PLAYER 2 -->
+        <div class="player">
+            <div class="player-header">
+                <h3>Player 2</h3>
+                <div id="stars2" class="stars"></div>
+            </div>
+            <div class="numpad">
+                <button onclick="answer(2,1)"><img src="assets/numbers/1.png"></button>
+                <button onclick="answer(2,2)"><img src="assets/numbers/2.png"></button>
+                <button onclick="answer(2,3)"><img src="assets/numbers/3.png"></button>
+                <button onclick="answer(2,4)"><img src="assets/numbers/4.png"></button>
+                <button onclick="answer(2,5)"><img src="assets/numbers/5.png"></button>
+                <button onclick="answer(2,6)"><img src="assets/numbers/6.png"></button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BACK BUTTON -->
+    <a href="index.html" class="back-btn">
+        <img src="assets/icons/back.png" class="back-icon">
+    </a>
+
+    <script src="game.js"></script>
+</body>
+</html>

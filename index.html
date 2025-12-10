@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Edukasi Makanan Tradisional</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay loop muted playsinline id="bg-video"
+        style="
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        ">
+        <source src="assets/img/bg.mp4" type="video/mp4">
+    </video>
+
+    <!-- BACKSOUND -->
+    <audio id="bgm" src="assets/audio/backsound.mp3" loop></audio>
+
+    <!-- SOUND TOGGLE BUTTON -->
+    <img id="sound-icon" 
+         src="assets/icons/sound-on.png" 
+         class="sound-btn" 
+         alt="Sound Toggle"
+         onclick="toggleSound()">
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <h1 class="title">Jelajah Jajanan Nusantara</h1>
+        <p class="subtitle">Belajar sambil bermain untuk anak usia dini 🍡</p>
+
+<div class="menu-buttons">
+    <a href="edukasi.html" class="icon-menu">
+        <img src="assets/icons/icon_edukasi.png" alt="Edukasi">
+        <span>Edukasi</span>
+    </a>
+
+    <a href="bermain.html" class="icon-menu">
+        <img src="assets/icons/icon_play.png" alt="Bermain">
+        <span>Bermain</span>
+    </a>
+</div>
+
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+body {
+    margin: 0;
+    font-family: "Baloo 2", sans-serif;
+    background: url("assets/img/bg-edukasi.jpg") no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+/* Container */
+.edu-container {
+    width: 100%;
+    padding-top: 30px;
+}
+
+/* ===========================
+   CAROUSEL
+=========================== */
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    margin: auto;
+    margin-bottom: 40px;
+    height: 220px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.7s ease;
+}
+
+.carousel-item {
+    min-width: 100%;
+    text-align: center;
+}
+
+.carousel-item img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    animation: pop 0.5s ease;
+}
+
+.carousel-item p {
+    margin-top: 5px;
+    font-size: 20px;
+    color: #444;
+}
+
+/* ===========================
+   GRID 3 × 2
+=========================== */
+.grid-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.grid-cards {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.food-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform .3s;
+}
+
+.food-card:hover {
+    transform: scale(1.06);
+}
+
+.food-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.food-card h3 {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* POP ANIMATION */
+@keyframes pop {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* =====================================
+   POPUP BACKDROP
+===================================== */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    backdrop-filter: blur(4px);
+}
+
+.hidden {
+    display: none;
+}
+
+/* =====================================
+   POPUP BOX
+===================================== */
+.popup-box {
+    position: relative;
+    width: 350px;         /* diperbesar biar video lega */
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    animation: fadeScale 0.35s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* =====================================
+   VIDEO STYLE — CLEAN, NO CONTROLS
+===================================== */
+#popup-video {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    background: #000;
+
+    /* Hilangkan controls default */
+    outline: none;
+}
+
+/* Safari fix agar tombol tidak muncul */
+video::-webkit-media-controls {
+    display: none !important;
+}
+
+video::-webkit-media-controls-enclosure {
+    display: none !important;
+}
+
+/* =====================================
+   CLOSE BUTTON
+===================================== */
+.close-btn {
+    background: transparent;
+    border: none;
+    font-size: 32px;
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 999;
+    display: inline-block;
+    transition: 0.2s ease-in-out;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+.back-icon {
+    width: 100px;   /* kamu bisa ubah 40–70px sesuai selera */
+    height: 100px;
+}
+
+
+
+/* Popup text */
+#popup-title {
+    font-size: 22px;
+    margin: 5px 0 0;
+    color: #333;
+}
+
+#popup-text {
+    font-size: 16px;
+    color: #555;
+}
+
+@keyframes fadeScale {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
